@@ -1,8 +1,9 @@
 ## Documentation:
 * [Components](https://github.com/ncedu-tlt/cloudbox/wiki/Components)
+* [Database overview] (https://github.com/ncedu-tlt/cloudbox/wiki/Database)
 * [Pages description](https://github.com/ncedu-tlt/cloudbox/wiki/Pages-description)
 * [Use cases](https://github.com/ncedu-tlt/cloudbox/wiki/Use-cases)
-* [Database overview] (https://github.com/ncedu-tlt/cloudbox/wiki/Database)
+
 
 ## Guides: 
 * [Instruments](https://github.com/ncedu-tlt/cloudbox/wiki/Instruments)
