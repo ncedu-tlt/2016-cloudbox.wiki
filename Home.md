@@ -4,4 +4,5 @@
 * [Use cases](https://github.com/ncedu-tlt/cloudbox/wiki/Use-cases)
 
 ## Guides: 
+* [Instruments](https://github.com/ncedu-tlt/cloudbox/wiki/Instruments)
 * [How to open project in NetBeans](https://github.com/ncedu-tlt/cloudbox/wiki/How-to-open-project-in-NetBeans)
