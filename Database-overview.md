@@ -1,6 +1,6 @@
 ## База данных v.0.3
 
-![Представление базы данных](https://leto45f.storage.yandex.net/rdisk/18cf35c852d79456b4ebc6dacddc2219e1aaaffd6cd6ceae48a0a6b2b35ad49e/inf/e2av0BqxSoxaBc_mWN6H_0aF6D0_r0e17k_M6aeoJxNekv6-uEIHUPrlJIY_W3WEl7-MpCSPHtXAB6s3hOtUkw==?uid=0&filename=graph0.3.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=92728220613e6f881beeb61b5adb4fca&force_default=no&ycrid=na-5704817b65457833eb28c2b9398604fb-downloader6h)
+![Представление базы данных](https://leto15d.storage.yandex.net/rdisk/db562d1f341ad9b4dd9f33875a64c3542f3c09575aaff6d782a8daad910d9527/inf/smv7HdlWiOmnapYdJhaerJy2OIezFtpCPdpXDO2djd9ZKi-qwwH3la8xWAYo3ZM3-7GmtiXhBtORp-CIYt3Faw==?uid=0&filename=graph0.3.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=92728220613e6f881beeb61b5adb4fca&force_default=no&ycrid=na-aaf06a3ccf38ce90d581dc79808aa3c3-downloader10h)
 
 [Регистрация нового юзера cloudbox (от sys)](https://drive.google.com/file/d/0B-4fw3oFHFMBeHNwajVTOEg2V2s/view?usp=sharing)
 
