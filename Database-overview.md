@@ -1,7 +1,7 @@
 ## База данных v.0.31
 0.31. Добавил поле USERPIC для ссылки на аватар
 
-![Представление базы данных](https://leto3d.storage.yandex.net/rdisk/5817169e9e7fbcf69d5793d72c6501a07793957d5b8d324dc2e884045c073257/inf/H4ilzWRFNzoaoTU7nu3pDqQJ8idCGf0AXgzqH_WTAgDfuJAk9rGTRBzvU9PYhIGXBpSe_5TKUrmOkDuExx2Xlg==?uid=0&filename=graph0.31.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=92728220613e6f881beeb61b5adb4fca&force_default=no&ycrid=na-96a2fb45b560efcbdc062bf6bd5dc691-downloader6d)
+![Представление базы данных](https://leto17h.storage.yandex.net/rdisk/cc63bcfac481ab66dd19e15229206052fecf919ea8a5e6b74ccfae4857e7decc/inf/vst0fa2N9KY_HxDUyyFjCSFcqq7d1uzzubhoHxzEdYsm7Df3Vt66midrYtYOWJzdBspobZ-pYFVXJQZaZT6zIg==?uid=0&filename=graph0.31.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=92728220613e6f881beeb61b5adb4fca&force_default=no&ycrid=na-4fd20cdbcdc9a83605383f0b49406cb3-downloader12h)
 
 [Регистрация нового юзера cloudbox (от sys)](https://drive.google.com/file/d/0B-4fw3oFHFMBeHNwajVTOEg2V2s/view?usp=sharing)
 
