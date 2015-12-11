@@ -1,6 +1,6 @@
 ## База данных v.0.3
 
-![Структура базы 0.3](https://lh3.googleusercontent.com/oPszfMXas05jxWUDYAn8GhmxRJJ9azPBfNfsT4DjAu_ly6FvEOTc4XQKn5jNhv-IErG9NL5Bfjd09SxtrCFMTQ3Qs6wlsD2BcqG7GTWEcwFU3lgQmtGp6MFP9BSz8AkDcPCF6SCQyT_t5e0tEr98Cnhmz1FWFVY_5EG0RRg_ehFZTWiZZAPrjfMh3s2XKvHT6sN--pCFmmK4lgdUBXcDPhoWdQF5F2S_nY1Q8_5_m8YJOKkEA_5pt-atvUvoK_uEkj7LWyMWR_CPW0oNcyFPm2izMmMFaY1qPjb_f9Out_nfSairfvT9rVk7BLWqfWGa_Z3YJgOYjB7rJvC9RTNKN6npDTYMSWi_4G7-doCnKLblknwyP-6FkhF8B0jNCxNyAHlhaJ6VSQNdHVKEVXJH5LxUpEiQ0YNbW_X3xnWIEYc4Fa2LotE8wQfC2UQc4DRkvlK6AqAzxD9MSUjlYr6b8GEBBV0_FVJWw7TdecbV8ElLtVpMGaJzfdDGg6Pt-6im1N2SjrkEw8c3iQHoJ5u_X2WONJPHDPYBoI0reC_Q5zP1_rHmgAuNG5WSfn9nqa1KMQ_r=w1407-h995-no)
+![Структура базы 0.3](https://drive.google.com/file/d/0B-4fw3oFHFMBY2FHbml0NEZKdDQ/view?usp=sharing)
 
 [Регистрация нового юзера cloudbox (от sys)](https://drive.google.com/file/d/0B-4fw3oFHFMBeHNwajVTOEg2V2s/view?usp=sharing)
 
