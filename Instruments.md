@@ -10,3 +10,4 @@
 6. Oracle XE
 7. HTML5,CSS3, JavaScript (JQuery, AngularJS или другой фреймворк), Bootstrap (облегчает форматирование HTML странички)
 8. Skype чат https://join.skype.com/gEnufgGtiTnB 
+9. Создание мокапов страниц: https://moqups.com
