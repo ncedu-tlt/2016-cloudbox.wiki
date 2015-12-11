@@ -8,7 +8,6 @@
 [Файл sql для создания таблиц 0.31](https://drive.google.com/file/d/0B-4fw3oFHFMBU0dPOHFhS0ttR0k/view?usp=sharing)
 
 upgrade 0.3 -> 0.31 
-
 `ALTER TABLE CB_USER ADD (USERPIC VARCHAR2(100 CHAR));`
 
 
