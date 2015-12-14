@@ -68,4 +68,5 @@
   10. Кнопка "Вернуться" - на страницу профиля
 
 На изображении снизу приблизительная логика работы со страницей профиля юзера
+(подправил чуть-чуть 15.12)
 ![Логика работы со страницей профиля юзера](https://s06g.storage.yandex.net/rdisk/0b7856dc463a43edc9987ed9d950c8bb7dad6fb12455eca1700df6eaddd44c64/inf/mCTzEzMfGb2cOsFUpPhrtCy_MVLPwnYaaQX0fczI3LfcjGyQ5ffvwDmMNbwZXIfIR4Ycy3QamCI-AjO5uy73MA%3D%3D?uid=0&filename=%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82+%D1%8E%D0%B7%D0%B5%D1%80+v.1.1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=50b3079d386a3073badc5e589482e9ea&force_default=no&ycrid=na-8468152e59a4c6706c646b663b244ee1-downloader10g&ts=526e4e0717616&s=25a10a559395bdde0d8cf40000063c5ddcea5a8ee5dee1e1b5e77daceb5206a6&bp=/31/1/data-0.14:27857532880:192967)
