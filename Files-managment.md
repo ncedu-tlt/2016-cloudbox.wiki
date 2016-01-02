@@ -1,0 +1,16 @@
+# Менеджмент файлов
+
+## EntityFileController (работа с БД)
+
+![Представление работы с файлами БД](https://leto8g.storage.yandex.net/rdisk/5c73e478fd4b1f1f4ece03987bf883dc3dc9ca70d2b3329f7b862fce47238e37/inf/CW2E2QuJJ8wue2E44E9vJvb2AkeKPTusifaIVeCDNles7ydqPoyybiI3zq4fjemQAi7G2aQ4dgur6ICXMo9_Tg==?uid=0&filename=graphics1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=c2cf274b459cfd1aa836075bd909a393&force_default=no&ycrid=na-e1bcbe07bd5c08834ae665e2b8f1bf31-downloader13g)
+
+На рисунке выше моё видение способа менеджмента файлов со стороны БД. Работу с диском прикручиваю "на ходу". Просьба делиться своими соображениями, т.к. логика реализована пока что далеко не вся (на 02.01.16) и не хотелось бы значительных изменений, когда многое будет реализовано. Ниже буду писать реализованные методы и параметры для передачи.
+
+
+_**A.0 - ArrayList<EntityFile> getFilesList(String userID)**,_
+_Возвращает список файлов по UserID из таблицы CB_USERFILE, где нет отметки об удалении_
+
+_**А.1 - EntityFile createEntityFile(String fileName, Integer ownerId)**,_
+_неявно вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо_
+
+_**А.3 - Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо_
