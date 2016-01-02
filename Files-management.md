@@ -14,3 +14,6 @@ _**А.1 - EntityFile createEntityFile(String fileName, Integer ownerId)**,_
 _неявно вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо_
 
 _**А.3 - Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо_
+
+_**Б.0 - ArrayList<EntityFile> getMyDeletedFilesList(String userID)**,_
+_Возвращает список файлов по UserID из таблицы CB_USERFILE, где есть отметка об удалении и все файлы являются файлами пользователя_
