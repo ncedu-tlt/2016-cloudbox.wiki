@@ -9,6 +9,13 @@
 
 _**A.0 - ArrayList<EntityFile> getMyFilesList(String userID)**,_
 _Возвращает список файлов по UserID из таблицы CB_USERFILE, где нет отметки об удалении и все файлы являются файлами пользователя_
+`SELECT * 
+FROM CB_FILE 
+JOIN CB_USERFILE ON CB_FILE.FILEID = CB_USERFILE.UF_FILEID 
+WHERE (CB_USERFILE.UF_USERID = 1) 
+AND (CB_USERFILE.UF_DEL IS NULL)
+AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
+ORDER BY CB_FILE.FILENAME;`
 
 _**А.1 - EntityFile createEntityFile(String fileName, Integer ownerId)**,_
 _создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE_
@@ -17,3 +24,10 @@ _**А.3 - Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** осущ
 
 _**Б.0 - ArrayList<EntityFile> getMyDeletedFilesList(String userID)**,_
 _Возвращает список файлов по UserID из таблицы CB_USERFILE, где есть отметка об удалении и все файлы являются файлами пользователя_
+`SELECT * 
+FROM CB_FILE 
+JOIN CB_USERFILE ON CB_FILE.FILEID = CB_USERFILE.UF_FILEID 
+WHERE (CB_USERFILE.UF_USERID = 1) 
+AND (CB_USERFILE.UF_DEL IS NOT NULL)
+AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
+ORDER BY CB_FILE.FILENAME;`
