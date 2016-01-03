@@ -4,6 +4,7 @@
 * [Files management] (https://github.com/ncedu-tlt/cloudbox/wiki/Files-management)
 * [Pages description](https://github.com/ncedu-tlt/cloudbox/wiki/Pages-description)
 * [Use cases](https://github.com/ncedu-tlt/cloudbox/wiki/Use-cases)
+* [User access](https://github.com/ncedu-tlt/cloudbox/wiki/User-access)
 
 
 ## Guides: 
