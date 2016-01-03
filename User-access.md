@@ -1,0 +1,1 @@
+Для того, чтобы сделать доступным те или иные страницы для разных групп пользователей, надо зайти в **War** часть проекта, папка [**Webapp\Web-Inf\site_map_settings.xml**](https://github.com/ncedu-tlt/cloudbox/blob/master/cloudbox-web/src/main/webapp/WEB-INF/site_map_settings.xml), и добавить необходимые страницы в нужную группу.
