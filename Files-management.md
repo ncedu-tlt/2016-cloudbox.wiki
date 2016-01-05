@@ -5,8 +5,8 @@
 ![Представление работы с файлами БД](https://leto8g.storage.yandex.net/rdisk/5c73e478fd4b1f1f4ece03987bf883dc3dc9ca70d2b3329f7b862fce47238e37/inf/CW2E2QuJJ8wue2E44E9vJvb2AkeKPTusifaIVeCDNles7ydqPoyybiI3zq4fjemQAi7G2aQ4dgur6ICXMo9_Tg==?uid=0&filename=graphics1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=c2cf274b459cfd1aa836075bd909a393&force_default=no&ycrid=na-e1bcbe07bd5c08834ae665e2b8f1bf31-downloader13g)
 
 На рисунке выше представлен интерфейс работы с файлами на страничке drive.jsp. 
-В квадратиках указаны соответственно функции доступные для тех или иных групп файлов.
-Группы файлов разбиты на буквы А-Г соответственно.
+В квадратиках указаны функции доступные для тех или иных групп файлов.
+Группы файлов разбиты на буквы А-Г.
 Каждой группе присвоен список доступных операций с файлами.
 Ниже представлен список реализованных методов обозначенных как группа и номер операции (А.2, В.1).
 
