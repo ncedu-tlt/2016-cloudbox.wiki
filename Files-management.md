@@ -7,7 +7,7 @@
 На рисунке выше моё видение способа менеджмента файлов со стороны БД. Работа с диском пока что не реализована, но Андрей П. создал класс для работы с диском, в будущем планирую использовать его наработки. Просьба делиться своими соображениями, т.к. логика реализована пока что далеко не вся (на 02.01.16) и не хотелось бы значительных изменений, когда многое будет реализовано. Ниже буду писать реализованные методы и параметры для передачи.
 
 
-**A.0 - ArrayList<EntityFile> getMyFilesList(String userID)** - Возвращает список файлов по UserID из таблицы CB_USERFILE, где нет отметки об удалении и все файлы являются файлами пользователя
+A.0 - **ArrayList<EntityFile> getMyFilesList(String userID)** - Возвращает список файлов по UserID из таблицы CB_USERFILE, где нет отметки об удалении и все файлы являются файлами пользователя.
 
 `SELECT *
 FROM CB_FILE
@@ -17,13 +17,13 @@ AND (CB_USERFILE.UF_DEL IS NULL)
 AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
 ORDER BY CB_FILE.FILENAME;`
 
-**А.1 - EntityFile createEntityFile(String fileName, Integer ownerId)** - Создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE
+А.1 - **EntityFile createEntityFile(String fileName, Integer ownerId)** - Создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE.
 
-**А.3 - Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** - Осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо
+А.3 - **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** - Осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо.
 
-**А.5 - Boolean deleteFileToTrash(Integer idUser, Integer idFile)** - Добавляет в поле isDel таблицы CB_USERFILE время удаления SYSDATE (_вроде не работает в derby? - можно заменить на CURRENT_TIMESTAMP_), после чего вызывает метод **Boolean cleanDependenciesAfterDeleteToTrash(Integer idUser, Integer idFile)**, который удаляет все записи, где этот файл был расшарен
+А.5 - **Boolean deleteFileToTrash(Integer idUser, Integer idFile)** - Добавляет в поле isDel таблицы CB_USERFILE время удаления SYSDATE (вроде не работает в derby? - можно заменить на CURRENT_TIMESTAMP), после чего вызывает метод **Boolean cleanDependenciesAfterDeleteToTrash(Integer idUser, Integer idFile)**, который удаляет все записи, где этот файл был расшарен.
 
-**Б.0 - ArrayList<EntityFile> getMyDeletedFilesList(String userID)**, - Возвращает список файлов по UserID из таблицы CB_USERFILE, где есть отметка об удалении и все файлы являются файлами пользователя
+Б.0 - **ArrayList<EntityFile> getMyDeletedFilesList(String userID)**, - Возвращает список файлов по UserID из таблицы CB_USERFILE, где есть отметка об удалении и все файлы являются файлами пользователя.
 
 `SELECT * 
 FROM CB_FILE 
