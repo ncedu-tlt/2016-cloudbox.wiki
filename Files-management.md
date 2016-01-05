@@ -33,3 +33,8 @@ WHERE (CB_USERFILE.UF_USERID = ?)
 AND (CB_USERFILE.UF_DEL IS NOT NULL)
 AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
 ORDER BY CB_FILE.FILENAME;`
+
+
+## Other
+**ArrayList<EntityFile> getAllFiles()** - Возвращает коллекцию EntityFile из таблицы CB_USER
+**Entity User getFileData(Integer fileId)** - Возвращает EntityFile по ID
