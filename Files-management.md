@@ -37,4 +37,5 @@ ORDER BY CB_FILE.FILENAME;`
 
 ## Other
 **ArrayList<EntityFile> getAllFiles()** - Возвращает коллекцию EntityFile из таблицы CB_USER
-**Entity User getFileData(Integer fileId)** - Возвращает EntityFile по ID
+
+**EntityFile getFileData(Integer fileId)** - Возвращает EntityFile по ID
