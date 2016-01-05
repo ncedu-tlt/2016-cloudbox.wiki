@@ -17,15 +17,14 @@ AND (CB_USERFILE.UF_DEL IS NULL)
 AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
 ORDER BY CB_FILE.FILENAME;`
 
-_**А.1 - EntityFile createEntityFile(String fileName, Integer ownerId)**,_
-_создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE_
+**А.1 - EntityFile createEntityFile(String fileName, Integer ownerId)** - Создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE
 
-_**А.3 - Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо_
+**А.3 - Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** - Осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо
 
-_**А.5 - Boolean deleteFileToTrash(Integer idUser, Integer idFile)** добавляет в поле isDel таблицы CB_USERFILE время удаления SYSDATE (вроде не работает в derby? - можно заменить на CURRENT_TIMESTAMP), после чего вызывает метод **Boolean cleanDependenciesAfterDeleteToTrash(Integer idUser, Integer idFile)**, который удаляет все записи, где этот файл был расшарен_
+**А.5 - Boolean deleteFileToTrash(Integer idUser, Integer idFile)** - Добавляет в поле isDel таблицы CB_USERFILE время удаления SYSDATE (_вроде не работает в derby? - можно заменить на CURRENT_TIMESTAMP_), после чего вызывает метод **Boolean cleanDependenciesAfterDeleteToTrash(Integer idUser, Integer idFile)**, который удаляет все записи, где этот файл был расшарен
 
-_**Б.0 - ArrayList<EntityFile> getMyDeletedFilesList(String userID)**,_
-_Возвращает список файлов по UserID из таблицы CB_USERFILE, где есть отметка об удалении и все файлы являются файлами пользователя_
+**Б.0 - ArrayList<EntityFile> getMyDeletedFilesList(String userID)**, - Возвращает список файлов по UserID из таблицы CB_USERFILE, где есть отметка об удалении и все файлы являются файлами пользователя
+
 `SELECT * 
 FROM CB_FILE 
 JOIN CB_USERFILE ON CB_FILE.FILEID = CB_USERFILE.UF_FILEID 
