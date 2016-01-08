@@ -51,15 +51,13 @@ ORDER BY CB_FILE.FILENAME;`
 
 Г.1 -
 
-Г.2 -
+Г.2 - **void onceDeleteUserfile(Integer idUser, Integer idFile)** - Удаляет одну ссылку на файл из CB_USERFILE.
 
 
 ## Other
 **ArrayList<EntityFile> getAllFiles()** - Возвращает все файлы из таблицы CB_FILE в виде коллекции EntityFile 
 
 **EntityFile getFileData(Integer fileId)** - Возвращает по ID файл в виде EntityFile из таблицы CB_FILE 
-
-**void onceDeleteUserfile(Integer idUser, Integer idFile)** - Удаляет одну ссылку на файл из CB_USERFILE.
 
 **void fullDeleteUserfile(Integer idFile)** - Удаляет все ссылки на файл из CB_USERFILE.
 
