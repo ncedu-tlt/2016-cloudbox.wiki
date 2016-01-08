@@ -23,7 +23,7 @@ ORDER BY CB_FILE.FILENAME;`
 
 А.1 - **EntityFile createEntityFile(String fileName, Integer ownerId)** - Создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE.
 
-А.2 - 
+А.2 - Этот метод не будет находиться в EntityFileController, т.к. подразумевает обращение к жёсткому диску и будет находится в бине ответственном за работу с жёстким диском.
 
 А.3 - **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** - Осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо.
 
@@ -41,13 +41,13 @@ AND (CB_USERFILE.UF_DEL IS NOT NULL)
 AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
 ORDER BY CB_FILE.FILENAME;`
 
-Б.1 -
+Б.1 - **void deleteFileFromBD(Integer idUser, Integer idFile)**
 
 Б.2 - 
 
 В.1 - 
 
-В.2 -
+В.2 - **void deleteFileFromBD(Integer idUser, Integer idFile).**
 
 Г.1 -
 
@@ -58,3 +58,9 @@ ORDER BY CB_FILE.FILENAME;`
 **ArrayList<EntityFile> getAllFiles()** - Возвращает все файлы из таблицы CB_FILE в виде коллекции EntityFile 
 
 **EntityFile getFileData(Integer fileId)** - Возвращает по ID файл в виде EntityFile из таблицы CB_FILE 
+
+**void onceDeleteUserfile(Integer idUser, Integer idFile)** - Удаляет одну ссылку на файл из CB_USERFILE.
+
+**void fullDeleteUserfile(Integer idFile)** - Удаляет все ссылки на файл из CB_USERFILE.
+
+**void deleteFile(Integer idFile)** - Удаляет ссылку на файл из CB_FILE.
