@@ -23,7 +23,11 @@ ORDER BY CB_FILE.FILENAME;`
 
 А.1 - **EntityFile createEntityFile(String fileName, Integer ownerId)** - Создаёт экземпляр EntityFile, осуществляет запись в CB_FILE, после чего вызывает метод **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)**, который осуществляет запись в CB_USERFILE.
 
+А.2 - 
+
 А.3 - **Boolean insertIntoUserFiles(Integer idUser, Integer idFile)** - Осуществляет запись в CB_USERFILE и возвращает true - если всё хорошо.
+
+А.4 -
 
 А.5 - **Boolean deleteFileToTrash(Integer idUser, Integer idFile)** - Добавляет в поле isDel таблицы CB_USERFILE время удаления SYSDATE (вроде не работает в derby? - можно заменить на CURRENT_TIMESTAMP), после чего вызывает метод **Boolean cleanDependenciesAfterDeleteToTrash(Integer idUser, Integer idFile)**, который удаляет все записи, где этот файл был расшарен.
 
@@ -36,6 +40,18 @@ WHERE (CB_USERFILE.UF_USERID = ?)
 AND (CB_USERFILE.UF_DEL IS NOT NULL)
 AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
 ORDER BY CB_FILE.FILENAME;`
+
+Б.1 -
+
+Б.2 - 
+
+В.1 - 
+
+В.2 -
+
+Г.1 -
+
+Г.2 -
 
 
 ## Other
