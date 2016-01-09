@@ -41,13 +41,13 @@ AND (CB_USERFILE.UF_DEL IS NOT NULL)
 AND (CB_FILE.FILEUSERID = CB_USERFILE.UF_USERID)
 ORDER BY CB_FILE.FILENAME;`
 
-Б.1 - **void deleteFileFromBD(Integer idUser, Integer idFile)**
+Б.1 - **void fullDeleteUserfile(Integer idFile)** - метод удаляющий все записи из таблицы CB_USERFILE, в которых есть ссылка idFile
 
 Б.2 - 
 
 В.1 - 
 
-В.2 - **void deleteFileFromBD(Integer idUser, Integer idFile).**
+В.2 - **void onceDeleteUserfile(Integer idUser, Integer idFile)** - удаляет одну ссылку на файл из CB_USERFILE.
 
 Г.1 -
 
@@ -59,6 +59,6 @@ ORDER BY CB_FILE.FILENAME;`
 
 **EntityFile getFileData(Integer fileId)** - Возвращает по ID файл в виде EntityFile из таблицы CB_FILE 
 
-**void fullDeleteUserfile(Integer idFile)** - Удаляет все ссылки на файл из CB_USERFILE.
+**void deleteFileFromBD(Integer idUser, Integer idFile)** - Метод сам определяет, является ли пользователь владельцем файла и на основании этого решает каким образом оптимально удалить записи о файле.
 
 **void deleteFile(Integer idFile)** - Удаляет ссылку на файл из CB_FILE.
