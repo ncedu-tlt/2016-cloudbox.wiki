@@ -59,6 +59,6 @@ ORDER BY CB_FILE.FILENAME;`
 
 **EntityFile getFileData(Integer fileId)** - Возвращает по ID файл в виде EntityFile из таблицы CB_FILE 
 
-**void deleteFileFromBD(Integer idUser, Integer idFile)** - Метод сам определяет, является ли пользователь владельцем файла и на основании этого решает каким образом оптимально удалить записи о файле.
+**void deleteFileFromBD(Integer idUser, Integer idFile)** - Метод сам определяет является ли пользователь владельцем файла и на основании этого решает каким образом оптимально удалить записи о файле из БД.
 
 **void deleteFile(Integer idFile)** - Удаляет ссылку на файл из CB_FILE.
