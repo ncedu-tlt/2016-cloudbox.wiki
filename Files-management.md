@@ -2,7 +2,7 @@
 
 ## EntityFileController (работа с БД)
 
-![Представление работы с файлами БД](https://leto8g.storage.yandex.net/rdisk/5c73e478fd4b1f1f4ece03987bf883dc3dc9ca70d2b3329f7b862fce47238e37/inf/CW2E2QuJJ8wue2E44E9vJvb2AkeKPTusifaIVeCDNles7ydqPoyybiI3zq4fjemQAi7G2aQ4dgur6ICXMo9_Tg==?uid=0&filename=graphics1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=c2cf274b459cfd1aa836075bd909a393&force_default=no&ycrid=na-e1bcbe07bd5c08834ae665e2b8f1bf31-downloader13g)
+![Представление работы с файлами БД](https://s64h.storage.yandex.net/rdisk/923f8af351ff3945162df87995bc6ba817269d51883417089971350d451d1c99/inf/mCTzEzMfGb2cOsFUpPhrtM2Ct2o8ZpCW5NiltKB2PJT5QSYaGdmFHjy5K3FccTQOuLp1RcClM4_KYOyJRHTDLg%3D%3D?uid=0&filename=graphics2.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=1b553917eb57f58837331325de5bf4ca&force_default=no&ycrid=na-97eaf34754c26989356e3e2a9890ed55-downloader10h&ts=52954c5ff4c6e&s=c06ccc8c874c6499db8424d78b4e6fa2eeeb89bf110832a28aa6382555f75911&bp=/35/3/data-0.4:15168647384:58041)
 
 На рисунке выше представлен интерфейс работы с файлами для стороны клиента. 
 В квадратиках указаны функции доступные для тех или иных групп файлов.
