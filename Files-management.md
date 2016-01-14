@@ -26,7 +26,7 @@ order by f.filename`
 
 А.3 - **void insertEntryInUserFile(Integer userId, Integer fileId)** - Осуществляет запись в CB_USERFILE
 
-А.4 -
+А.4 - **void createTempLink (Integer userId, String path)** --
 
 А.5 - **void markEntryFileAsTrash(Integer userId, Integer fileId)** - Помечает запись в CB_USERFILE как удалённую, устанавливая дату в поле uf_del
 
