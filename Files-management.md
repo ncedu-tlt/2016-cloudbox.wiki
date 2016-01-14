@@ -20,11 +20,11 @@ and uf.uf_del is null
 and f.fileuserid = uf.uf_userid
 order by f.filename`
 
-А.1 - **void storeEntityFile(EntityFile entityFile)** - Помещает запись об entityFile в БД
+А.1 - **void storeEntityFile(EntityFile entityFile)** - Помещает запись об entityFile в БД, вызывает метод **void insertEntryInUserFile(Integer userId, Integer fileId)**
 
 А.2 - _Этот метод не будет находиться в EntityFileController, т.к. подразумевает обращение к жёсткому диску и будет находится в бине ответственном за работу с жёстким диском._
 
-А.3 - **void insertEntryInUserFile(Integer userId, Integer fileId)** - Осуществляет запись в CB_USERFILE
+А.3 - **void insertEntryInUserFile(Integer userId, Integer fileId)** - расшаривает файл с userId пользователю c fileId
 
 А.4 - **void createTempLink (Integer userId, String path)** --
 
@@ -49,9 +49,9 @@ B.1 -
 
 В.2 - **void onceDeleteEntryFromUserfile(Integer userId, Integer fileId)** - удаляет одну ссылку на файл из CB_USERFILE.
 
-Г.1 -
+Г.1 - **void onceDeleteEntryFromUserfile(Integer userId, Integer fileId)** - Удаляет одну ссылку на файл из CB_USERFILE.
 
-Г.2 - **void onceDeleteEntryFromUserfile(Integer userId, Integer fileId)** - Удаляет одну ссылку на файл из CB_USERFILE.
+Г.2 - **void insertEntryInUserFile(Integer userId, Integer fileId)** - расшаривает файл с userId пользователю c fileId
 
 
 ## Other
