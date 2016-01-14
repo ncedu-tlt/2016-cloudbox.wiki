@@ -43,7 +43,9 @@ order by f.filename`
 
 Б.2 - 
 
-В.1 - 
+В.0 - **ArrayList<EntityFile> getSharedUserFiles(String userId)** - Возвращает список доступных файлов пользователю с userId
+
+B.1 -
 
 В.2 - **void onceDeleteEntryFromUserfile(Integer userId, Integer fileId)** - удаляет одну ссылку на файл из CB_USERFILE.
 
@@ -59,5 +61,5 @@ order by f.filename`
 
 **void deleteFileFromBD(Integer idUser, Integer idFile)** - Метод сам определяет является ли пользователь владельцем файла и на основании этого решает каким образом оптимально удалить записи о файле из БД.
 
-**void deleteFile(Integer idFile)** - Удаляет ссылку на файл из CB_FILE.
+**void deleteEntryFromFile(Integer fileId)** - Удаляет ссылку на файл из CB_FILE.
 
