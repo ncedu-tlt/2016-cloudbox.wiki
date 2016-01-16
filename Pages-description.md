@@ -3,7 +3,7 @@
 2. Кнопки войти/зарегистрироваться
 3. Кнопка восстановления пароля (опционально)
 
-![](https://lh4.googleusercontent.com/oxZ92hxLNMAB7cGMeFyW-gjKXFaNdj4IVUYvAViSKAtzjo85PLlHi1Z3bfPcDynzvGDFqw=w1342-h523)
+![](https://leto40g.storage.yandex.net/rdisk/d5f825285e5bca8ae560bd1e8b5cdc15026e527765f67fee734e92ed8d318d6f/inf/BLjX1wPQuDqbpsI-Ynb7pG4KDj5SufWSOVtASMGvEPfxdNIG79911GikvouKytWXThVRJwoSP_JYdKFvg7Yokw==?uid=0&filename=auth_600.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=96c3369546de258ab27d2885af3bbcfe&force_default=no&ycrid=na-c9950d54bd6630ff741d1616418e5190-downloader6g)
 
 ## Экран регистрации
 1. Поле для ввода логина и пароля (с подтверждением)
@@ -33,7 +33,7 @@
 5. Блок поиска(строка поиска)
 6. Логотип разработчиков
 
-![](https://lh3.googleusercontent.com/PTlEDJ9OoPYmIycT2BX_xm_M2rRmsF-jQEZxUAccn_VntHFIRVHPkwWPneF-O4mNqjwUqg=w1342-h523)
+![](https://leto14g.storage.yandex.net/rdisk/5e87bf0124ea4a7fe46582cfd273b032c343b43e2c570e5fcc57a5e25a05ab72/inf/Ey2CMK1faxZrVA5lks8VQutilLXXEcSEcU3nq65ghe4wDId6FdWTxDcKA3N16XnbbNEilpeE6l73tpMSA43Upw==?uid=0&filename=main.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=96c3369546de258ab27d2885af3bbcfe&force_default=no&ycrid=na-b4425c7626df559ba561e17164c1af08-downloader6g)
 
 ## Экран админки
 Мне кажется будет удобнее унификация, где возможно, страничек для пользователей с разным статусом.
@@ -68,4 +68,4 @@
   10. Кнопка "Вернуться" - на страницу профиля
 
 На изображении снизу приблизительная логика работы со страницей профиля юзера
-![Логика работы со страницей профиля юзера](https://s06g.storage.yandex.net/rdisk/0b7856dc463a43edc9987ed9d950c8bb7dad6fb12455eca1700df6eaddd44c64/inf/mCTzEzMfGb2cOsFUpPhrtCy_MVLPwnYaaQX0fczI3LfcjGyQ5ffvwDmMNbwZXIfIR4Ycy3QamCI-AjO5uy73MA%3D%3D?uid=0&filename=%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82+%D1%8E%D0%B7%D0%B5%D1%80+v.1.1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=50b3079d386a3073badc5e589482e9ea&force_default=no&ycrid=na-8468152e59a4c6706c646b663b244ee1-downloader10g&ts=526e4e0717616&s=25a10a559395bdde0d8cf40000063c5ddcea5a8ee5dee1e1b5e77daceb5206a6&bp=/31/1/data-0.14:27857532880:192967)
+![Логика работы со страницей профиля юзера](https://s06g.storage.yandex.net/rdisk/0b7856dc463a43edc9987ed9d950c8bb7dad6fb12455eca1700df6eaddd44c64/inf/mCTzEzMfGb2cOsFUpPhrtCy_MVLPwnYaaQX0fczI3LfcjGyQ5ffvwDmMNbwZXIfIR4Ycy3QamCI-AjO5uy73MA%3D%3D?uid=0&filename=%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82+%D1%8E%D0%B7%D0%B5%D1%80+v.1.1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=96c3369546de258ab27d2885af3bbcfe&force_default=no&ycrid=na-9f11fc8cd71d673c68b6de74e3ee8faa-downloader6g&ts=52971f5763edf&s=912b255de2cbd7f36857e9dfd792ced57af3e56b8a9255c7c320a763bf4feb44&bp=/31/1/data-0.14:43318457981:192967)
