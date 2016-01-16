@@ -26,7 +26,7 @@ order by f.filename`
 
 А.3 - **void insertEntryInUserFile(Integer userId, Integer fileId)** - расшаривает файл с userId пользователю c fileId
 
-А.4 - **void createTempLink (Integer userId, String path)** --
+А.4 - **void createTempLink (Integer userId, String path)** -- нету ещё
 
 А.5 - **void markEntryFileAsTrash(Integer userId, Integer fileId)** - Помечает запись в CB_USERFILE как удалённую, устанавливая дату в поле uf_del
 
@@ -41,11 +41,11 @@ order by f.filename`
 
 Б.1 - **void fullDeleteEntryFromUserfile(Integer fileId)** - метод удаляющий все записи из таблицы CB_USERFILE, в которых есть ссылка idFile
 
-Б.2 - 
+Б.2 - **void restoreFromTrash(Integer userId, Integer fileId)** - метод cтирает отметку об удалении у файла устанавливая значение поля uf_del таблицы CB_USERFILE в null.
 
 В.0 - **ArrayList<EntityFile> getSharedUserFiles(String userId)** - Возвращает список доступных файлов пользователю с userId
 
-B.1 -
+B.1 - _Этот метод не будет находиться в EntityFileController, т.к. подразумевает обращение к жёсткому диску и будет находится в бине ответственном за работу с жёстким диском._
 
 В.2 - **void onceDeleteEntryFromUserfile(Integer userId, Integer fileId)** - удаляет одну ссылку на файл из CB_USERFILE.
 
