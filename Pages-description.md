@@ -3,7 +3,7 @@
 2. Кнопки войти/зарегистрироваться
 3. Кнопка восстановления пароля (опционально)
 
-![](https://leto40g.storage.yandex.net/rdisk/d5f825285e5bca8ae560bd1e8b5cdc15026e527765f67fee734e92ed8d318d6f/inf/BLjX1wPQuDqbpsI-Ynb7pG4KDj5SufWSOVtASMGvEPfxdNIG79911GikvouKytWXThVRJwoSP_JYdKFvg7Yokw==?uid=0&filename=auth_600.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=96c3369546de258ab27d2885af3bbcfe&force_default=no&ycrid=na-c9950d54bd6630ff741d1616418e5190-downloader6g)
+https://drive.google.com/file/d/0B-4fw3oFHFMBenRlZE1TS0g4ZkU/view?usp=sharing
 
 ## Экран регистрации
 1. Поле для ввода логина и пароля (с подтверждением)
