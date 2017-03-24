@@ -33,7 +33,7 @@
 5. Блок поиска(строка поиска)
 6. Логотип разработчиков
 
-![](https://leto14g.storage.yandex.net/rdisk/5e87bf0124ea4a7fe46582cfd273b032c343b43e2c570e5fcc57a5e25a05ab72/inf/Ey2CMK1faxZrVA5lks8VQutilLXXEcSEcU3nq65ghe4wDId6FdWTxDcKA3N16XnbbNEilpeE6l73tpMSA43Upw==?uid=0&filename=main.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=96c3369546de258ab27d2885af3bbcfe&force_default=no&ycrid=na-b4425c7626df559ba561e17164c1af08-downloader6g)
+https://drive.google.com/file/d/0B-4fw3oFHFMBMXoyVHc0MXZ1M0U/view?usp=sharing
 
 ## Экран админки
 Мне кажется будет удобнее унификация, где возможно, страничек для пользователей с разным статусом.
